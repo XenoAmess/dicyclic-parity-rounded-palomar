@@ -1,0 +1,200 @@
+version: "v0.4"
+project:
+  name: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+  description: >-
+    Formal results on inversion extensions, counting permuting subgroup pairs,
+    parity recurrences and finite integer inequalities for the separation estimates.
+  authors: [Jin Xu]
+  responsible_maintainers: [Jin Xu]
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.GR]
+  msc2020: [20D60, 20D30, 05A30]
+sources:
+  - title: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+    type: article
+    id: 10.5281/zenodo.25646228
+    location: https://doi.org/10.5281/zenodo.25646228
+    relationship: formalizes
+    authors: [Jin Xu]
+    note: Preprint v1. The formalization is partial.
+status:
+  scope: >-
+    Additional formalization for version v1. All 33 floors, ceilings and lower differences at truncation six and the minimum of the unabridged table.
+    The independent challenge contains statement placeholders.
+    See the claim index for hypotheses, auxiliary results and limitations.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6]
+      framework: OpenAI Codex
+      tool_setup: >-
+        OpenAI Codex assisted extensively in mathematical arguments, writing,
+        proof development, code, tests and statement extraction. Lean 4.37.1
+        with Std is used throughout.
+  notes: Jin Xu directed and checked the work and participated in the Lean formalization.
+fidelity:
+  divergences: >-
+    Finite sums and conditional recurrence identities have the hypotheses
+    shown in their respective statements. The analytic passage to the
+    probability limits, classification details and experimental execution
+    history are outside this snapshot's verified scope.
+review:
+  status: agent-reviewed
+  notes: Internal review. No external peer review is claimed.
+alignment:
+  namespace: Dicyclic
+  statements:
+    - source: "Rounded0 / Dicyclic.Rounded.row00"
+      lean: Dicyclic.Rounded.row00
+      module: Solution
+      status: proved
+    - source: "Rounded0 / Dicyclic.Rounded.row08"
+      lean: Dicyclic.Rounded.row08
+      module: Solution
+      status: proved
+    - source: "Rounded0 / Dicyclic.Rounded.row16"
+      lean: Dicyclic.Rounded.row16
+      module: Solution
+      status: proved
+    - source: "Rounded0 / Dicyclic.Rounded.row24"
+      lean: Dicyclic.Rounded.row24
+      module: Solution
+      status: proved
+    - source: "Rounded0 / Dicyclic.Rounded.row32"
+      lean: Dicyclic.Rounded.row32
+      module: Solution
+      status: proved
+    - source: "Rounded1 / Dicyclic.Rounded.row01"
+      lean: Dicyclic.Rounded.row01
+      module: Solution
+      status: proved
+    - source: "Rounded1 / Dicyclic.Rounded.row09"
+      lean: Dicyclic.Rounded.row09
+      module: Solution
+      status: proved
+    - source: "Rounded1 / Dicyclic.Rounded.row17"
+      lean: Dicyclic.Rounded.row17
+      module: Solution
+      status: proved
+    - source: "Rounded1 / Dicyclic.Rounded.row25"
+      lean: Dicyclic.Rounded.row25
+      module: Solution
+      status: proved
+    - source: "Rounded2 / Dicyclic.Rounded.row02"
+      lean: Dicyclic.Rounded.row02
+      module: Solution
+      status: proved
+    - source: "Rounded2 / Dicyclic.Rounded.row10"
+      lean: Dicyclic.Rounded.row10
+      module: Solution
+      status: proved
+    - source: "Rounded2 / Dicyclic.Rounded.row18"
+      lean: Dicyclic.Rounded.row18
+      module: Solution
+      status: proved
+    - source: "Rounded2 / Dicyclic.Rounded.row26"
+      lean: Dicyclic.Rounded.row26
+      module: Solution
+      status: proved
+    - source: "Rounded3 / Dicyclic.Rounded.row03"
+      lean: Dicyclic.Rounded.row03
+      module: Solution
+      status: proved
+    - source: "Rounded3 / Dicyclic.Rounded.row11"
+      lean: Dicyclic.Rounded.row11
+      module: Solution
+      status: proved
+    - source: "Rounded3 / Dicyclic.Rounded.row19"
+      lean: Dicyclic.Rounded.row19
+      module: Solution
+      status: proved
+    - source: "Rounded3 / Dicyclic.Rounded.row27"
+      lean: Dicyclic.Rounded.row27
+      module: Solution
+      status: proved
+    - source: "Rounded4 / Dicyclic.Rounded.row04"
+      lean: Dicyclic.Rounded.row04
+      module: Solution
+      status: proved
+    - source: "Rounded4 / Dicyclic.Rounded.row12"
+      lean: Dicyclic.Rounded.row12
+      module: Solution
+      status: proved
+    - source: "Rounded4 / Dicyclic.Rounded.row20"
+      lean: Dicyclic.Rounded.row20
+      module: Solution
+      status: proved
+    - source: "Rounded4 / Dicyclic.Rounded.row28"
+      lean: Dicyclic.Rounded.row28
+      module: Solution
+      status: proved
+    - source: "Rounded5 / Dicyclic.Rounded.row05"
+      lean: Dicyclic.Rounded.row05
+      module: Solution
+      status: proved
+    - source: "Rounded5 / Dicyclic.Rounded.row13"
+      lean: Dicyclic.Rounded.row13
+      module: Solution
+      status: proved
+    - source: "Rounded5 / Dicyclic.Rounded.row21"
+      lean: Dicyclic.Rounded.row21
+      module: Solution
+      status: proved
+    - source: "Rounded5 / Dicyclic.Rounded.row29"
+      lean: Dicyclic.Rounded.row29
+      module: Solution
+      status: proved
+    - source: "Rounded6 / Dicyclic.Rounded.row06"
+      lean: Dicyclic.Rounded.row06
+      module: Solution
+      status: proved
+    - source: "Rounded6 / Dicyclic.Rounded.row14"
+      lean: Dicyclic.Rounded.row14
+      module: Solution
+      status: proved
+    - source: "Rounded6 / Dicyclic.Rounded.row22"
+      lean: Dicyclic.Rounded.row22
+      module: Solution
+      status: proved
+    - source: "Rounded6 / Dicyclic.Rounded.row30"
+      lean: Dicyclic.Rounded.row30
+      module: Solution
+      status: proved
+    - source: "Rounded7 / Dicyclic.Rounded.row07"
+      lean: Dicyclic.Rounded.row07
+      module: Solution
+      status: proved
+    - source: "Rounded7 / Dicyclic.Rounded.row15"
+      lean: Dicyclic.Rounded.row15
+      module: Solution
+      status: proved
+    - source: "Rounded7 / Dicyclic.Rounded.row23"
+      lean: Dicyclic.Rounded.row23
+      module: Solution
+      status: proved
+    - source: "Rounded7 / Dicyclic.Rounded.row31"
+      lean: Dicyclic.Rounded.row31
+      module: Solution
+      status: proved
+    - source: "Rounded / Dicyclic.Rounded.entire"
+      lean: Dicyclic.Rounded.entire
+      module: Solution
+      status: proved
+    - source: "Rounded / Dicyclic.Rounded.extent"
+      lean: Dicyclic.Rounded.extent
+      module: Solution
+      status: proved
+    - source: "Rounded / Dicyclic.Rounded.minimum"
+      lean: Dicyclic.Rounded.minimum
+      module: Solution
+      status: proved
+    - source: "Rounded / Dicyclic.Rounded.displayed"
+      lean: Dicyclic.Rounded.displayed
+      module: Solution
+      status: proved
